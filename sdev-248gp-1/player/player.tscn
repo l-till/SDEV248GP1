@@ -325,7 +325,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"death",
-"speed": 5.0
+"speed": 2.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -532,6 +532,7 @@ texture_filter = 1
 position = Vector2(0, -11)
 sprite_frames = SubResource("SpriteFrames_qpa8y")
 animation = &"attack_up"
+frame = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223079847]
 position = Vector2(0, -4)

@@ -47,7 +47,7 @@ func set_life():
 #
 func _on_spawn(position: Vector2, direction: String):
 	global_position = position
-	$AnimatedSprite2D.play("walk_" + direction)
+	$AnimatedSprite2D.play("idle" + direction)
 	$AnimatedSprite2D.stop()
 
 #
